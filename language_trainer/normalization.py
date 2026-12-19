@@ -27,6 +27,12 @@ def katakana_to_hiragana(value):
     )
 
 
+def clean_japanese_reading(value):
+    return "".join(
+        character for character in value if "ぁ" <= character <= "ヶ" or character == "ー"
+    )
+
+
 def contains_kanji(value):
     return any("\u4e00" <= character <= "\u9fff" for character in value)
 

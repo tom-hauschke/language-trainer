@@ -14,6 +14,7 @@ def google_translate(word, source_language, target_language):
             ("tl", target_language),
             ("dt", "t"),
             ("dt", "rm"),
+            ("dt", "bd"),
             ("q", word),
         ]
     )
@@ -38,9 +39,23 @@ def google_translate(word, source_language, target_language):
     romaji = html.unescape(re.sub(r"\s+", " ", " ".join(romaji_parts)).strip())
     if not text:
         raise ValueError(f"No translation returned for {word!r}")
+    dictionary = []
+    if len(payload) > 1 and isinstance(payload[1], list):
+        for group in payload[1]:
+            if not isinstance(group, list) or len(group) < 2:
+                continue
+            part_of_speech, terms = group[0], group[1]
+            if isinstance(part_of_speech, str) and isinstance(terms, list):
+                dictionary.append(
+                    {
+                        "part_of_speech": part_of_speech,
+                        "terms": [term for term in terms if isinstance(term, str)],
+                    }
+                )
     return {
         "text": text,
         "romaji": romaji,
+        "dictionary": dictionary,
         "source": make_source(
             "Google Translate",
             source_url,

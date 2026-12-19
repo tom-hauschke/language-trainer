@@ -19,6 +19,22 @@ class WiktionaryTests(unittest.TestCase):
         wikitext = "* Spanish: {{tt|es|[[hola|¡Hola!]]}}"
         self.assertEqual(parse_translations(wikitext)["es"][0]["text"], "hola")
 
+    def test_translation_sense_metadata_is_preserved(self):
+        wikitext = """===Noun===
+====Translations====
+{{trans-top|abode}}
+* Japanese: {{tt+|ja|家|tr=ie}}
+{{trans-bottom}}
+===Verb===
+====Translations====
+{{trans-top|to house}}
+* Japanese: {{tt+|ja|家%屋|tr=ie}}
+"""
+        parsed = parse_translations(wikitext)
+        self.assertEqual(parsed["ja"][0]["part_of_speech"], "Noun")
+        self.assertEqual(parsed["ja"][0]["sense"], "abode")
+        self.assertEqual(parsed["ja"][1]["part_of_speech"], "Verb")
+
     def test_japanese_readings_are_extracted(self):
         wikitext = """==Japanese==
 ====Pronunciation====

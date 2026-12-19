@@ -62,6 +62,10 @@ def validate_vocabulary(data):
         japanese = entry.get("translations", {}).get("ja")
         if japanese and (not japanese.get("reading") or not japanese.get("romaji")):
             raise ValueError(f"Japanese entry {entry.get('id')} is missing reading or romaji")
+        if japanese:
+            for alternative in japanese.get("alternatives", []):
+                if not alternative.get("reading") or not alternative.get("romaji"):
+                    raise ValueError(f"Japanese alternative in {entry.get('id')} is incomplete")
 
 
 def add_entry(data, entry):

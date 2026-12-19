@@ -61,14 +61,22 @@ function matches(answer, accepted, normalizer = normalizeAnswer) {
   return Boolean(normalized) && accepted.some(candidate => normalizer(candidate) === normalized);
 }
 
+function japaneseAlternatives(expected) {
+  if (expected.alternatives?.length) return expected.alternatives;
+  return [{ text: expected.text, reading: expected.reading, romaji: expected.romaji, sources: expected.sources }];
+}
+
 function japaneseCandidates(expected) {
+  const alternativeWritings = japaneseAlternatives(expected).flatMap(alternative => [
+    alternative.text,
+    alternative.reading,
+    alternative.romaji,
+  ]);
   return [
-    ...(expected.accepted || [expected.text]),
-    ...(expected.accepted_readings || [expected.reading]),
-    ...(expected.accepted_romaji || [expected.romaji]),
-    expected.text,
-    expected.reading,
-    expected.romaji,
+    ...alternativeWritings,
+    ...(expected.accepted || []),
+    ...(expected.accepted_readings || []),
+    ...(expected.accepted_romaji || []),
   ].filter(Boolean);
 }
 
@@ -100,8 +108,14 @@ function openSources(language, translation) {
   elements.sourcesTitle.textContent = `${languageNames[language]}: ${translation.text}`;
   elements.sourcesContent.replaceChildren();
   if (language === "ja") {
-    const reading = makeElement("p", "source-reading", `Hiragana: ${translation.reading} · Romaji: ${translation.romaji}`);
-    elements.sourcesContent.append(reading);
+    const writings = japaneseAlternatives(translation)
+      .map(alternative => `${alternative.text} (${alternative.reading}, ${alternative.romaji})`)
+      .join(" · ");
+    elements.sourcesContent.append(makeElement("p", "source-reading", `Accepted writings: ${writings}`));
+  } else if (translation.accepted?.length > 1) {
+    elements.sourcesContent.append(
+      makeElement("p", "source-reading", `Accepted answers: ${translation.accepted.join(" / ")}`)
+    );
   }
   const confidence = makeElement("p", "confidence", `Confidence: ${translation.confidence || "unrated"}`);
   elements.sourcesContent.append(confidence);
@@ -240,8 +254,11 @@ function checkAnswers(event) {
     if (result.language === "ja") {
       const writings = makeElement("span", "japanese-writings");
       writings.append(document.createTextNode("Kanji/Japanese: "));
-      writings.append(wordButton("ja", result.expected));
-      writings.append(document.createTextNode(` · Hiragana: ${result.expected.reading} · Romaji: ${result.expected.romaji}`));
+      japaneseAlternatives(result.expected).forEach((alternative, index) => {
+        if (index) writings.append(document.createTextNode(" · "));
+        writings.append(wordButton("ja", alternative));
+        writings.append(document.createTextNode(` (${alternative.reading}, ${alternative.romaji})`));
+      });
       item.append(writings);
     } else if (!result.correct) {
       item.append(document.createTextNode(" Expected: "));

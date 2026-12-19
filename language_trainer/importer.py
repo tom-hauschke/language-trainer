@@ -8,6 +8,7 @@ from .normalization import (
     contains_kana,
     contains_kanji,
     katakana_to_hiragana,
+    clean_japanese_reading,
     normalize_answer,
     normalize_romaji,
     normalize_text,
@@ -39,6 +40,51 @@ def translation_matches(result, candidate, target_language):
     if target_language == "ja" and result.get("romaji") and candidate.get("romaji"):
         return normalize_romaji(result["romaji"]) == normalize_romaji(candidate["romaji"])
     return False
+
+
+def unique_values(values, normalizer=normalize_answer):
+    result = []
+    seen = set()
+    for value in values:
+        if not value:
+            continue
+        key = normalizer(value)
+        if key and key not in seen:
+            seen.add(key)
+            result.append(value)
+    return result
+
+
+def candidates_for_meanings(candidates, matching_candidates):
+    if not matching_candidates:
+        return candidates
+    groups = {
+        (candidate.get("part_of_speech", ""), candidate.get("sense", ""))
+        for candidate in matching_candidates
+    }
+    relevant = [
+        candidate
+        for candidate in candidates
+        if (candidate.get("part_of_speech", ""), candidate.get("sense", "")) in groups
+    ]
+    return relevant or matching_candidates
+
+
+def japanese_candidate_writings(candidate):
+    readings = []
+    romajis = []
+    for part in re.split(r"[,、]", candidate.get("romaji", "")):
+        part = part.strip()
+        if not part:
+            continue
+        if contains_kana(part):
+            readings.append(clean_japanese_reading(katakana_to_hiragana(part)))
+        elif re.search(r"[A-Za-z]", part):
+            romajis.append(part)
+    text = candidate["text"]
+    if contains_kana(text) and not contains_kanji(text) and not readings:
+        readings = [clean_japanese_reading(katakana_to_hiragana(text))]
+    return readings, romajis
 
 
 class EntryBuilder:
@@ -88,7 +134,7 @@ class EntryBuilder:
             wikitext, wiki_sources = self.wiki(text)
             readings = parse_japanese_readings(wikitext)
         elif contains_kana(text):
-            readings = [katakana_to_hiragana(text)]
+            readings = [clean_japanese_reading(katakana_to_hiragana(text))]
         if google_result is None or not google_result.get("romaji"):
             google_result = self.google(text, "ja", "en")
         romaji = google_result.get("romaji", "")
@@ -115,6 +161,41 @@ class EntryBuilder:
             "accepted_romaji": [romaji],
             "sources": unique_sources(sources),
         }
+
+    def japanese_alternatives(self, result, candidates, wiki_sources):
+        alternatives = []
+        seen_texts = set()
+
+        def add(details):
+            text_key = normalize_answer(details["text"])
+            if not text_key or text_key in seen_texts:
+                return
+            seen_texts.add(text_key)
+            details["sources"] = unique_sources([*details.get("sources", []), *wiki_sources])
+            alternatives.append(details)
+
+        add(self.japanese_details(result["text"], result))
+        for candidate in candidates:
+            if len(alternatives) >= 4:
+                break
+            readings, romajis = japanese_candidate_writings(candidate)
+            added = False
+            if readings and romajis:
+                add(
+                    {
+                        "text": candidate["text"],
+                        "reading": readings[0],
+                        "romaji": romajis[0],
+                        "sources": [],
+                    }
+                )
+                added = True
+            if not added:
+                try:
+                    add(self.japanese_details(candidate["text"]))
+                except Exception:
+                    continue
+        return alternatives
 
     def build_entry(self, source_language, source_text, frequency_source=None, strict=True):
         if source_language not in LANGUAGES:
@@ -172,6 +253,20 @@ class EntryBuilder:
             matching_candidates = [
                 candidate for candidate in candidates if translation_matches(result, candidate, target_language)
             ]
+            relevant_candidates = candidates_for_meanings(candidates, matching_candidates)
+            dictionary_candidates = []
+            for group in result.get("dictionary", []):
+                for term in group["terms"][:2]:
+                    if normalize_answer(term) != normalize_answer(result["text"]):
+                        dictionary_candidates.append(
+                            {
+                                "text": term,
+                                "romaji": "",
+                                "part_of_speech": group["part_of_speech"],
+                                "sense": "dictionary",
+                            }
+                        )
+            alternative_candidates = dictionary_candidates + relevant_candidates
             pivot_target = source_language != "en" and target_language == "en"
             verified = source_verified and (pivot_target or bool(matching_candidates))
             if pivot_target and normalize_answer(result["text"]) != normalize_answer(english_result["text"]):
@@ -179,18 +274,28 @@ class EntryBuilder:
             if not verified:
                 issues.append(f"Could not cross-check {source_language}->{target_language} for {source_text!r}")
             if target_language == "ja":
-                details = self.japanese_details(result["text"], result)
-                details["sources"].extend(result_sources)
-                details["sources"].extend(wiki_sources)
-                details["sources"] = unique_sources(details["sources"])
-                details["accepted"] = list(dict.fromkeys([result["text"]] + [c["text"] for c in matching_candidates]))
-                details["accepted_romaji"] = list(
-                    dict.fromkeys([result["romaji"]] + [c["romaji"] for c in matching_candidates if c.get("romaji")])
+                alternatives = self.japanese_alternatives(result, alternative_candidates, wiki_sources)
+                details = dict(alternatives[0])
+                details["alternatives"] = alternatives
+                details["accepted"] = unique_values([alternative["text"] for alternative in alternatives])
+                details["accepted_readings"] = unique_values(
+                    [alternative["reading"] for alternative in alternatives]
+                )
+                details["accepted_romaji"] = unique_values(
+                    [alternative["romaji"] for alternative in alternatives], normalize_romaji
+                )
+                details["sources"] = unique_sources(
+                    [
+                        *details.get("sources", []),
+                        *result_sources,
+                        *wiki_sources,
+                        *(source for alternative in alternatives for source in alternative.get("sources", [])),
+                    ]
                 )
             else:
                 details = {
                     "text": result["text"],
-                    "accepted": list(dict.fromkeys([result["text"]] + [c["text"] for c in matching_candidates])),
+                    "accepted": unique_values([result["text"], *(candidate["text"] for candidate in alternative_candidates)]),
                     "sources": [*result_sources, *wiki_sources],
                 }
             details["confidence"] = "high" if verified else "medium"
