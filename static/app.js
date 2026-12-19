@@ -10,6 +10,7 @@ const state = {
   entries: [],
   currentEntry: null,
   sourceLanguage: null,
+  mode: "selected",
 };
 
 const elements = {
@@ -18,6 +19,8 @@ const elements = {
   quizCard: document.querySelector("#quiz-card"),
   errorCard: document.querySelector("#error-card"),
   errorMessage: document.querySelector("#error-message"),
+  modeInputs: document.querySelectorAll('input[name="practice-mode"]'),
+  languageSelect: document.querySelector("#language-select"),
   sourceLanguage: document.querySelector("#source-language"),
   startButton: document.querySelector("#start-button"),
   promptLanguage: document.querySelector("#prompt-language"),
@@ -51,6 +54,27 @@ function normalizeRomaji(value) {
 function matches(answer, accepted, normalizer = normalizeAnswer) {
   const normalized = normalizer(answer);
   return Boolean(normalized) && accepted.some(candidate => normalizer(candidate) === normalized);
+}
+
+function japaneseCandidates(expected) {
+  return [
+    ...(expected.accepted || [expected.text]),
+    ...(expected.accepted_readings || [expected.reading]),
+    ...(expected.accepted_romaji || [expected.romaji]),
+    expected.text,
+    expected.reading,
+    expected.romaji,
+  ].filter(Boolean);
+}
+
+function matchesJapanese(answer, expected) {
+  const normalizedAnswer = normalizeAnswer(answer);
+  const normalizedRomajiAnswer = normalizeRomaji(answer);
+  return japaneseCandidates(expected).some(candidate => {
+    const textMatches = normalizedAnswer && normalizeAnswer(candidate) === normalizedAnswer;
+    const romajiMatches = normalizedRomajiAnswer && normalizeRomaji(candidate) === normalizedRomajiAnswer;
+    return textMatches || romajiMatches;
+  });
 }
 
 function makeElement(tag, className, text) {
@@ -99,11 +123,19 @@ function renderStats() {
   elements.stats.textContent = `${state.entries.length} entries · ${wordCount} words · starter data ${updated}`;
 }
 
+function currentMode() {
+  return document.querySelector('input[name="practice-mode"]:checked').value;
+}
+
+function updateModeVisibility() {
+  elements.languageSelect.hidden = currentMode() === "random";
+}
+
 function chooseEntry() {
-  const selected = elements.sourceLanguage.value;
-  const sourceLanguage = selected === "random"
+  state.mode = currentMode();
+  const sourceLanguage = state.mode === "random"
     ? languageOrder[Math.floor(Math.random() * languageOrder.length)]
-    : selected;
+    : elements.sourceLanguage.value;
   const entry = state.entries[Math.floor(Math.random() * state.entries.length)];
   state.currentEntry = entry;
   state.sourceLanguage = sourceLanguage;
@@ -130,7 +162,6 @@ function renderQuiz() {
     const field = makeElement("div", "answer-field");
     const label = makeElement("label", "", `Answer in ${languageNames[language]}`);
     label.htmlFor = `answer-${language}`;
-    field.append(label);
     const input = document.createElement("input");
     input.id = `answer-${language}`;
     input.name = `answer-${language}`;
@@ -138,26 +169,10 @@ function renderQuiz() {
     input.required = true;
     if (language === "ja") {
       input.lang = "ja";
-      field.append(input);
-      const readingLabel = makeElement("label", "", "Hiragana reading");
-      readingLabel.htmlFor = `reading-${language}`;
-      const readingInput = document.createElement("input");
-      readingInput.id = `reading-${language}`;
-      readingInput.name = `reading-${language}`;
-      readingInput.lang = "ja";
-      readingInput.autocomplete = "off";
-      readingInput.required = true;
-      field.append(readingLabel, readingInput);
-      const romajiLabel = makeElement("label", "", "Romaji");
-      romajiLabel.htmlFor = `romaji-${language}`;
-      const romajiInput = document.createElement("input");
-      romajiInput.id = `romaji-${language}`;
-      romajiInput.name = `romaji-${language}`;
-      romajiInput.autocomplete = "off";
-      romajiInput.required = true;
-      field.append(romajiLabel, romajiInput);
+      input.placeholder = "Japanese, hiragana, or romaji";
+      field.append(label, input, makeElement("p", "hint", "One answer is enough."));
     } else {
-      field.append(input);
+      field.append(label, input);
     }
     elements.answerFields.append(field);
   });
@@ -171,15 +186,10 @@ function checkAnswers(event) {
   targetLanguages.forEach(language => {
     const expected = entry.translations[language];
     const answer = document.querySelector(`#answer-${language}`).value;
-    let correct = matches(answer, expected.accepted || [expected.text]);
-    let readingCorrect = true;
-    let romajiCorrect = true;
-    if (language === "ja") {
-      readingCorrect = matches(document.querySelector(`#reading-${language}`).value, expected.accepted_readings || [expected.reading], normalizeAnswer);
-      romajiCorrect = matches(document.querySelector(`#romaji-${language}`).value, expected.accepted_romaji || [expected.romaji], normalizeRomaji);
-      correct = correct && readingCorrect && romajiCorrect;
-    }
-    results.push({ language, expected, correct, readingCorrect, romajiCorrect });
+    const correct = language === "ja"
+      ? matchesJapanese(answer, expected)
+      : matches(answer, expected.accepted || [expected.text]);
+    results.push({ language, expected, correct });
   });
   elements.feedback.replaceChildren();
   const summary = makeElement("p", results.every(result => result.correct) ? "success" : "failure",
@@ -189,14 +199,15 @@ function checkAnswers(event) {
   results.forEach(result => {
     const item = document.createElement("li");
     item.append(makeElement("strong", "", `${languageNames[result.language]}: ${result.correct ? "correct" : "not quite"}`));
-    if (!result.correct) {
+    if (result.language === "ja") {
+      const writings = makeElement("span", "japanese-writings");
+      writings.append(document.createTextNode("Kanji/Japanese: "));
+      writings.append(wordButton("ja", result.expected));
+      writings.append(document.createTextNode(` · Hiragana: ${result.expected.reading} · Romaji: ${result.expected.romaji}`));
+      item.append(writings);
+    } else if (!result.correct) {
       item.append(document.createTextNode(" Expected: "));
       item.append(wordButton(result.language, result.expected));
-      if (result.language === "ja") {
-        item.append(makeElement("span", "", ` · ${result.expected.reading} · ${result.expected.romaji}`));
-      }
-    } else if (result.language === "ja") {
-      item.append(makeElement("span", "", ` · ${result.expected.reading} · ${result.expected.romaji}`));
     }
     list.append(item);
   });
@@ -220,6 +231,7 @@ async function loadVocabulary() {
   }
 }
 
+elements.modeInputs.forEach(input => input.addEventListener("change", updateModeVisibility));
 elements.startButton.addEventListener("click", chooseEntry);
 elements.nextButton.addEventListener("click", chooseEntry);
 elements.answerForm.addEventListener("submit", checkAnswers);
@@ -228,4 +240,5 @@ elements.sourcesDialog.addEventListener("click", event => {
   if (event.target === elements.sourcesDialog) elements.sourcesDialog.close();
 });
 
+updateModeVisibility();
 loadVocabulary();

@@ -18,18 +18,30 @@
     </header>
 
     <section class="card setup-card" id="setup-card">
-      <label for="source-language">Prompt language</label>
+      <fieldset class="mode-picker">
+        <legend>Practice mode</legend>
+        <label class="mode-option">
+          <input type="radio" name="practice-mode" value="selected" checked>
+          <span><strong>Choose a language</strong><small>Keep the same prompt language for every word.</small></span>
+        </label>
+        <label class="mode-option">
+          <input type="radio" name="practice-mode" value="random">
+          <span><strong>Random every word</strong><small>Choose a new prompt language each time.</small></span>
+        </label>
+      </fieldset>
       <div class="setup-row">
-        <select id="source-language">
-          <option value="random">Random language</option>
-          <option value="en">English</option>
-          <option value="de">Deutsch</option>
-          <option value="es">Español</option>
-          <option value="ja">日本語</option>
-        </select>
+        <div class="language-select" id="language-select">
+          <label for="source-language">Prompt language</label>
+          <select id="source-language">
+            <option value="en">English</option>
+            <option value="de">Deutsch</option>
+            <option value="es">Español</option>
+            <option value="ja">日本語</option>
+          </select>
+        </div>
         <button id="start-button" class="primary" type="button">Start practice</button>
       </div>
-      <p class="hint">Japanese answers include the Japanese text, hiragana reading, and romaji.</p>
+      <p class="hint">Japanese answers accept Japanese text, hiragana, or romaji in one field.</p>
     </section>
 
     <section class="card quiz-card" id="quiz-card" hidden>

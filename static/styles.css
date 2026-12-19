@@ -93,6 +93,62 @@ h2 {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
+  align-items: end;
+}
+
+.mode-picker {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 20px;
+  padding: 0;
+  border: 0;
+}
+
+.mode-picker legend {
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.mode-option {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin: 0;
+  padding: 12px;
+  border: 1px solid #e1e6f0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.mode-option:has(input:checked) {
+  border-color: #9eabe8;
+  background: #f0f3ff;
+}
+
+.mode-option input {
+  width: auto;
+  margin-top: 4px;
+  accent-color: #5267d8;
+}
+
+.mode-option span {
+  display: grid;
+  gap: 4px;
+}
+
+.mode-option small {
+  color: #647089;
+  font-weight: 400;
+}
+
+.language-select {
+  flex: 1;
+  min-width: 220px;
+}
+
+.language-select select {
+  max-width: none;
 }
 
 select,
@@ -236,6 +292,16 @@ button {
 .result-list .word-button {
   display: inline;
   margin-left: 4px;
+}
+
+.japanese-writings {
+  display: block;
+  margin-top: 6px;
+  color: #647089;
+}
+
+.japanese-writings .word-button {
+  margin-left: 0;
 }
 
 .sources-dialog {

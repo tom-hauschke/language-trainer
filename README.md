@@ -1,6 +1,6 @@
 # Language Trainer
 
-A local-only vocabulary trainer for English, German, Spanish, and Japanese. It shows one word and asks for translations in the other three languages. Japanese answers include the Japanese text, hiragana reading, and romaji.
+A local-only vocabulary trainer for English, German, Spanish, and Japanese. It shows one word and asks for translations in the other three languages. Japanese answers accept Japanese text, hiragana, or romaji in one field, and the results show all three writings.
 
 ## Run locally
 
@@ -11,6 +11,11 @@ python3 server.py
 ```
 
 Open [http://127.0.0.1:8000](http://127.0.0.1:8000). The server binds only to loopback and is intended for a single local user.
+
+## Practice modes
+
+- **Choose a language** keeps the selected prompt language for every word.
+- **Random every word** selects a new prompt language each time and asks for translations into the other three languages.
 
 ## Vocabulary and sources
 
