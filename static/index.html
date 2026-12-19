@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Language Trainer</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Local vocabulary practice</p>
+        <h1>Language Trainer</h1>
+        <p class="subtitle">Translate one word into the other three languages.</p>
+      </div>
+      <div id="stats" class="stats" aria-live="polite"></div>
+    </header>
+
+    <section class="card setup-card" id="setup-card">
+      <fieldset class="mode-picker">
+        <legend>Practice mode</legend>
+        <label class="mode-option">
+          <input type="radio" name="practice-mode" value="selected" checked>
+          <span><strong>Choose a language</strong><small>Keep the same prompt language for every word.</small></span>
+        </label>
+        <label class="mode-option">
+          <input type="radio" name="practice-mode" value="random">
+          <span><strong>Random every word</strong><small>Choose a new prompt language each time.</small></span>
+        </label>
+      </fieldset>
+      <div class="setup-row">
+        <div class="language-select" id="language-select">
+          <label for="source-language">Prompt language</label>
+          <select id="source-language">
+            <option value="en">English</option>
+            <option value="de">Deutsch</option>
+            <option value="es">Español</option>
+            <option value="ja">日本語</option>
+          </select>
+        </div>
+        <button id="start-button" class="primary" type="button">Start practice</button>
+      </div>
+      <p class="hint">Japanese answers accept Japanese text, hiragana, or romaji in one field.</p>
+    </section>
+
+    <section class="card quiz-card" id="quiz-card" hidden>
+      <p id="schedule-note" class="hint"></p>
+      <div class="prompt-block">
+        <span class="language-label" id="prompt-language"></span>
+        <button class="word-button prompt-word" id="prompt-word" type="button"></button>
+        <p class="reading" id="prompt-reading"></p>
+      </div>
+      <form id="answer-form">
+        <div id="answer-fields" class="answer-fields"></div>
+        <div class="form-actions">
+          <button class="primary" type="submit">Check answers</button>
+          <button class="secondary" id="next-button" type="button" hidden>Next word</button>
+        </div>
+      </form>
+      <div id="feedback" class="feedback" aria-live="polite"></div>
+    </section>
+
+    <section class="card error-card" id="error-card" hidden>
+      <h2>Could not load vocabulary</h2>
+      <p id="error-message"></p>
+    </section>
+  </main>
+
+  <dialog id="sources-dialog" class="sources-dialog">
+    <div class="dialog-header">
+      <div>
+        <p class="eyebrow">Word sources</p>
+        <h2 id="sources-title"></h2>
+      </div>
+      <button id="close-sources" class="icon-button" type="button" aria-label="Close">×</button>
+    </div>
+    <div id="sources-content"></div>
+  </dialog>
+
+  <script src="/static/spaced-repetition.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
