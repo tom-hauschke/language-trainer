@@ -1,0 +1,1497 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-19T08:59:19.621999+00:00",
+  "last_run": "2026-12-19T08:59:19.621996+00:00",
+  "entries": [
+    {
+      "id": "en-b77451fe23",
+      "source_language": "en",
+      "created_at": "2026-12-19T08:58:58.277355+00:00",
+      "frequency_sources": [
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "Wiktionary frequency list",
+          "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        }
+      ],
+      "translations": {
+        "en": {
+          "text": "hello",
+          "accepted": [
+            "hello"
+          ],
+          "sources": [
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=hello&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "de": {
+          "text": "Hallo",
+          "accepted": [
+            "Hallo",
+            "hallo"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=hello",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=hello&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "es": {
+          "text": "Hola",
+          "accepted": [
+            "Hola",
+            "hola"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=hello",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=hello&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "ja": {
+          "text": "こんにちは",
+          "reading": "こんにちは",
+          "romaji": "Kon'nichiwa",
+          "accepted": [
+            "こんにちは",
+            "今日は"
+          ],
+          "accepted_readings": [
+            "こんにちは"
+          ],
+          "accepted_romaji": [
+            "Kon'nichiwa",
+            "konnichi wa"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=hello",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=hello&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary frequency list",
+              "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "en-147b375f35",
+      "source_language": "en",
+      "created_at": "2026-12-19T08:58:58.277355+00:00",
+      "frequency_sources": [
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "Wiktionary frequency list",
+          "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        }
+      ],
+      "translations": {
+        "en": {
+          "text": "house",
+          "accepted": [
+            "house"
+          ],
+          "sources": [
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=house&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=house%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "de": {
+          "text": "Haus",
+          "accepted": [
+            "Haus"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=house",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=house&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=house%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "es": {
+          "text": "casa",
+          "accepted": [
+            "casa"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=house",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=house&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=house%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "ja": {
+          "text": "家",
+          "reading": "いえ",
+          "romaji": "Ie",
+          "accepted": [
+            "家"
+          ],
+          "accepted_readings": [
+            "いえ"
+          ],
+          "accepted_romaji": [
+            "Ie",
+            "いえ, ie, うち, uchi"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=house",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=%E5%AE%B6&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=house&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=house%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary frequency list",
+              "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "en-5856e45c21",
+      "source_language": "en",
+      "created_at": "2026-12-19T08:58:58.277355+00:00",
+      "frequency_sources": [
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "Wiktionary frequency list",
+          "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        }
+      ],
+      "translations": {
+        "en": {
+          "text": "water",
+          "accepted": [
+            "water"
+          ],
+          "sources": [
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=water&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=water%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "de": {
+          "text": "Wasser",
+          "accepted": [
+            "Wasser"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=water",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=water&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=water%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "es": {
+          "text": "agua",
+          "accepted": [
+            "agua"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=water",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=water&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=water%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "ja": {
+          "text": "水",
+          "reading": "みず",
+          "romaji": "Mizu",
+          "accepted": [
+            "水"
+          ],
+          "accepted_readings": [
+            "みず"
+          ],
+          "accepted_romaji": [
+            "Mizu",
+            "mizu"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=water",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=%E6%B0%B4&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=water&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=water%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary frequency list",
+              "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "en-25f9feaaf5",
+      "source_language": "en",
+      "created_at": "2026-12-19T08:58:58.277355+00:00",
+      "frequency_sources": [
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "Wiktionary frequency list",
+          "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        }
+      ],
+      "translations": {
+        "en": {
+          "text": "book",
+          "accepted": [
+            "book"
+          ],
+          "sources": [
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=book&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=book%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "de": {
+          "text": "Buch",
+          "accepted": [
+            "Buch"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=book",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=book&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=book%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "es": {
+          "text": "libro",
+          "accepted": [
+            "libro"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=book",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=book&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=book%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "ja": {
+          "text": "本",
+          "reading": "ほん",
+          "romaji": "Hon",
+          "accepted": [
+            "本"
+          ],
+          "accepted_readings": [
+            "ほん"
+          ],
+          "accepted_romaji": [
+            "Hon",
+            "ほん, hon"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=book",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=%E6%9C%AC&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=book&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=book%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary frequency list",
+              "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "en-0b28af8040",
+      "source_language": "en",
+      "created_at": "2026-12-19T08:58:58.277355+00:00",
+      "frequency_sources": [
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "Wiktionary frequency list",
+          "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        }
+      ],
+      "translations": {
+        "en": {
+          "text": "friend",
+          "accepted": [
+            "friend"
+          ],
+          "sources": [
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=friend&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=friend%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "de": {
+          "text": "Freund",
+          "accepted": [
+            "Freund"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=friend",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=friend&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=friend%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "es": {
+          "text": "amigo",
+          "accepted": [
+            "amigo"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=friend",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=friend&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=friend%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "ja": {
+          "text": "友人",
+          "reading": "ゆうじん",
+          "romaji": "Yūjin",
+          "accepted": [
+            "友人"
+          ],
+          "accepted_readings": [
+            "ゆうじん"
+          ],
+          "accepted_romaji": [
+            "Yūjin",
+            "ゆうじん, yūjin"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=friend",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=%E5%8F%8B%E4%BA%BA&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=friend&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=friend%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary frequency list",
+              "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "en-5083ac1664",
+      "source_language": "en",
+      "created_at": "2026-12-19T08:58:58.277355+00:00",
+      "frequency_sources": [
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "Wiktionary frequency list",
+          "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        }
+      ],
+      "translations": {
+        "en": {
+          "text": "food",
+          "accepted": [
+            "food"
+          ],
+          "sources": [
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=food&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "de": {
+          "text": "Essen",
+          "accepted": [
+            "Essen"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=food",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=food&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "es": {
+          "text": "alimento",
+          "accepted": [
+            "alimento"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=food",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=food&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "ja": {
+          "text": "食べ物",
+          "reading": "たべもの",
+          "romaji": "Tabemono",
+          "accepted": [
+            "食べ物"
+          ],
+          "accepted_readings": [
+            "たべもの"
+          ],
+          "accepted_romaji": [
+            "Tabemono",
+            "たべもの, tabemono"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=food",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=%E9%A3%9F%E3%81%B9%E7%89%A9&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=food&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary frequency list",
+              "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "en-8dc0b7a0a9",
+      "source_language": "en",
+      "created_at": "2026-12-19T08:58:58.277355+00:00",
+      "frequency_sources": [
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "Wiktionary frequency list",
+          "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        }
+      ],
+      "translations": {
+        "en": {
+          "text": "time",
+          "accepted": [
+            "time"
+          ],
+          "sources": [
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=time&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=time%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "de": {
+          "text": "Zeit",
+          "accepted": [
+            "Zeit"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=time",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=time&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=time%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "es": {
+          "text": "tiempo",
+          "accepted": [
+            "tiempo"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=time",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=time&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=time%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "ja": {
+          "text": "時間",
+          "reading": "じかん",
+          "romaji": "Jikan",
+          "accepted": [
+            "時間"
+          ],
+          "accepted_readings": [
+            "じかん"
+          ],
+          "accepted_romaji": [
+            "Jikan",
+            "じかん, jikan"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=time",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=%E6%99%82%E9%96%93&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=time&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=time%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary frequency list",
+              "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "en-bea05a1ff5",
+      "source_language": "en",
+      "created_at": "2026-12-19T08:58:58.277355+00:00",
+      "frequency_sources": [
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "Wiktionary frequency list",
+          "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        }
+      ],
+      "translations": {
+        "en": {
+          "text": "day",
+          "accepted": [
+            "day"
+          ],
+          "sources": [
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=day&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=day%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "de": {
+          "text": "Tag",
+          "accepted": [
+            "Tag"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=day",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=day&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=day%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "es": {
+          "text": "día",
+          "accepted": [
+            "día"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=day",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=day&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=day%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "ja": {
+          "text": "日",
+          "reading": "ひ",
+          "romaji": "Hi",
+          "accepted": [
+            "日"
+          ],
+          "accepted_readings": [
+            "ひ"
+          ],
+          "accepted_romaji": [
+            "Hi",
+            "ひ, hi"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=day",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=%E6%97%A5&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=day&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=day%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary frequency list",
+              "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "en-167955c77b",
+      "source_language": "en",
+      "created_at": "2026-12-19T08:58:58.277355+00:00",
+      "frequency_sources": [
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "Wiktionary frequency list",
+          "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        }
+      ],
+      "translations": {
+        "en": {
+          "text": "name",
+          "accepted": [
+            "name"
+          ],
+          "sources": [
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=name&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "de": {
+          "text": "Name",
+          "accepted": [
+            "Name"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=name",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=name&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "es": {
+          "text": "nombre",
+          "accepted": [
+            "nombre"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=name",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=name&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "ja": {
+          "text": "名前",
+          "reading": "なまえ",
+          "romaji": "Namae",
+          "accepted": [
+            "名前"
+          ],
+          "accepted_readings": [
+            "なまえ"
+          ],
+          "accepted_romaji": [
+            "Namae",
+            "なまえ, namae",
+            "おなまえ, o-namae"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=name",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=%E5%90%8D%E5%89%8D&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=name&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary frequency list",
+              "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "en-2c8262b292",
+      "source_language": "en",
+      "created_at": "2026-12-19T08:58:58.277355+00:00",
+      "frequency_sources": [
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "FrequencyWords",
+          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        },
+        {
+          "name": "Wiktionary frequency list",
+          "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+          "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+        }
+      ],
+      "translations": {
+        "en": {
+          "text": "work",
+          "accepted": [
+            "work"
+          ],
+          "sources": [
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=work&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=work%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "de": {
+          "text": "arbeiten",
+          "accepted": [
+            "arbeiten"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=work",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=work&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=work%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "es": {
+          "text": "trabajar",
+          "accepted": [
+            "trabajar"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=work",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=work&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=work%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "FrequencyWords",
+              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        },
+        "ja": {
+          "text": "仕事",
+          "reading": "しごと",
+          "romaji": "Shigoto",
+          "accepted": [
+            "仕事"
+          ],
+          "accepted_readings": [
+            "しごと"
+          ],
+          "accepted_romaji": [
+            "Shigoto",
+            "しごと, shigoto"
+          ],
+          "sources": [
+            {
+              "name": "Google Translate",
+              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=work",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=%E4%BB%95%E4%BA%8B&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=work&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary",
+              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=work%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            },
+            {
+              "name": "Wiktionary frequency list",
+              "url": "https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/Japanese/5000_Most_Frequent_Words",
+              "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
+            }
+          ],
+          "confidence": "high"
+        }
+      },
+      "issues": []
+    }
+  ],
+  "frequency_indices": {}
+}
