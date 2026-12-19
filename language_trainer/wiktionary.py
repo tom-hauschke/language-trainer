@@ -1,6 +1,6 @@
 import html
 import re
-from urllib.parse import urlencode
+from urllib.parse import quote, urlencode
 
 from .constants import WIKTIONARY_API_ENDPOINT, WIKTIONARY_LANGUAGE_NAMES
 from .normalization import katakana_to_hiragana
@@ -29,7 +29,8 @@ def fetch_wiktionary(page, edition="en"):
     payload = fetch_json(url)
     if "parse" not in payload:
         raise ValueError(f"Wiktionary has no entry for {page!r}")
-    return payload["parse"].get("wikitext", ""), url
+    entry_url = f"https://{edition}.wiktionary.org/wiki/{quote(page.replace(' ', '_'), safe='/')}"
+    return payload["parse"].get("wikitext", ""), entry_url
 
 
 def clean_wikitext(value):

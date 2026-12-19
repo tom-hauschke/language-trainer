@@ -5,6 +5,7 @@ import tempfile
 from datetime import datetime, timezone
 
 from .normalization import normalize_text
+from .source_client import humanize_source_url
 
 
 DEFAULT_VOCABULARY = {
@@ -16,16 +17,29 @@ DEFAULT_VOCABULARY = {
 }
 
 
+def migrate_source_urls(data):
+    for entry in data.get("entries", []):
+        sources = list(entry.get("frequency_sources", []))
+        for translation in entry.get("translations", {}).values():
+            sources.extend(translation.get("sources", []))
+        for source in sources:
+            if not isinstance(source, dict):
+                continue
+            source["url"] = humanize_source_url(source.get("url", ""))
+
+
 def load_vocabulary(path):
     if not os.path.exists(path):
         return copy.deepcopy(DEFAULT_VOCABULARY)
     with open(path, encoding="utf-8") as handle:
         data = json.load(handle)
+    migrate_source_urls(data)
     validate_vocabulary(data)
     return data
 
 
 def save_vocabulary(path, data):
+    migrate_source_urls(data)
     data["updated_at"] = datetime.now(timezone.utc).isoformat()
     validate_vocabulary(data)
     directory = os.path.dirname(path)

@@ -66,7 +66,7 @@ class EntryBuilder:
                     raise
                 text, url = fetch_wiktionary(lowercase_page)
                 page = lowercase_page
-            sources = [make_source("Wiktionary", url, self.retrieved_at)]
+            sources = [make_source("Wiktionary", url, self.retrieved_at, f"Wiktionary: {page}")]
             combined = text
             if re.search(r"\{\{see translation subpage\|", text):
                 try:
@@ -75,7 +75,9 @@ class EntryBuilder:
                     subtext, suburl = "", None
                 if subtext:
                     combined += "\n" + subtext
-                    sources.append(make_source("Wiktionary", suburl, self.retrieved_at))
+                    sources.append(
+                        make_source("Wiktionary", suburl, self.retrieved_at, f"Wiktionary: {page}/translations")
+                    )
             self.wiki_cache[cache_key] = (combined, sources)
         return self.wiki_cache[cache_key]
 

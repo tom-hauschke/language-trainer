@@ -5,6 +5,7 @@ run:
 
 test:
 	python3 -m unittest discover -s tests -v
+	node tests/spaced_repetition.test.js
 
 seed:
 	python3 seed_data.py

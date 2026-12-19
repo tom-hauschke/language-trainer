@@ -18,6 +18,9 @@ def google_translate(word, source_language, target_language):
         ]
     )
     url = f"{GOOGLE_TRANSLATE_ENDPOINT}?{query}"
+    source_url = "https://translate.google.com/?" + urlencode(
+        {"sl": source_language, "tl": target_language, "text": word, "op": "translate"}
+    )
     payload = fetch_json(url)
     segments = payload[0] if payload and isinstance(payload[0], list) else []
     text_parts = []
@@ -38,5 +41,10 @@ def google_translate(word, source_language, target_language):
     return {
         "text": text,
         "romaji": romaji,
-        "source": make_source("Google Translate", url, None),
+        "source": make_source(
+            "Google Translate",
+            source_url,
+            None,
+            f"Google Translate: {source_language} → {target_language}",
+        ),
     }

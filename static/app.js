@@ -6,11 +6,15 @@ const languageNames = {
 };
 
 const languageOrder = ["en", "de", "es", "ja"];
+const scheduler = globalThis.SpacedRepetition;
 const state = {
   entries: [],
   currentEntry: null,
   sourceLanguage: null,
   mode: "selected",
+  progress: {},
+  seenEntryIds: new Set(),
+  practiceAhead: false,
 };
 
 const elements = {
@@ -26,6 +30,7 @@ const elements = {
   promptLanguage: document.querySelector("#prompt-language"),
   promptWord: document.querySelector("#prompt-word"),
   promptReading: document.querySelector("#prompt-reading"),
+  scheduleNote: document.querySelector("#schedule-note"),
   answerForm: document.querySelector("#answer-form"),
   answerFields: document.querySelector("#answer-fields"),
   feedback: document.querySelector("#feedback"),
@@ -103,7 +108,7 @@ function openSources(language, translation) {
   const list = makeElement("ul", "source-list");
   (translation.sources || []).forEach(source => {
     const item = document.createElement("li");
-    const link = makeElement("a", "", source.name);
+    const link = makeElement("a", "", source.label || source.name);
     link.href = source.url;
     link.target = "_blank";
     link.rel = "noreferrer";
@@ -119,8 +124,8 @@ function openSources(language, translation) {
 
 function renderStats() {
   const wordCount = state.entries.reduce((total, entry) => total + Object.keys(entry.translations).length, 0);
-  const updated = state.entries[0]?.created_at ? new Date(state.entries[0].created_at).toLocaleDateString() : "unknown";
-  elements.stats.textContent = `${state.entries.length} entries · ${wordCount} words · starter data ${updated}`;
+  const dueCount = scheduler.dueEntries(state.entries, state.progress).length;
+  elements.stats.textContent = `${dueCount} due · ${state.entries.length} entries · ${wordCount} words`;
 }
 
 function currentMode() {
@@ -136,7 +141,33 @@ function chooseEntry() {
   const sourceLanguage = state.mode === "random"
     ? languageOrder[Math.floor(Math.random() * languageOrder.length)]
     : elements.sourceLanguage.value;
-  const entry = state.entries[Math.floor(Math.random() * state.entries.length)];
+  const now = Date.now();
+  let candidates = scheduler.dueEntries(state.entries, state.progress, now)
+    .filter(entry => !state.seenEntryIds.has(entry.id));
+  let practiceAhead = false;
+  if (!candidates.length) {
+    const upcoming = state.entries
+      .filter(entry => !state.seenEntryIds.has(entry.id))
+      .sort((first, second) => scheduler.get(state.progress, first.id).due - scheduler.get(state.progress, second.id).due);
+    if (upcoming.length) {
+      candidates = upcoming;
+      practiceAhead = true;
+    } else {
+      state.seenEntryIds.clear();
+      candidates = scheduler.dueEntries(state.entries, state.progress, now);
+    }
+  }
+  if (!candidates.length) {
+    candidates = [...state.entries].sort(
+      (first, second) => scheduler.get(state.progress, first.id).due - scheduler.get(state.progress, second.id).due
+    );
+    practiceAhead = true;
+  }
+  const entry = practiceAhead
+    ? candidates[0]
+    : candidates[Math.floor(Math.random() * candidates.length)];
+  state.practiceAhead = practiceAhead;
+  state.seenEntryIds.add(entry.id);
   state.currentEntry = entry;
   state.sourceLanguage = sourceLanguage;
   renderQuiz();
@@ -147,6 +178,9 @@ function renderQuiz() {
   const source = entry.translations[state.sourceLanguage];
   elements.setupCard.hidden = true;
   elements.quizCard.hidden = false;
+  elements.scheduleNote.textContent = state.practiceAhead
+    ? "Practice ahead — this entry is scheduled for later."
+    : "Spaced repetition is shared across all four languages.";
   elements.promptLanguage.textContent = languageNames[state.sourceLanguage];
   elements.promptWord.textContent = source.text;
   elements.promptWord.onclick = () => openSources(state.sourceLanguage, source);
@@ -191,9 +225,13 @@ function checkAnswers(event) {
       : matches(answer, expected.accepted || [expected.text]);
     results.push({ language, expected, correct });
   });
+  const allCorrect = results.every(result => result.correct);
+  state.progress = scheduler.review(state.progress, entry.id, allCorrect);
+  scheduler.save(state.progress);
+  renderStats();
   elements.feedback.replaceChildren();
-  const summary = makeElement("p", results.every(result => result.correct) ? "success" : "failure",
-    results.every(result => result.correct) ? "All answers correct!" : "Review the answers below.");
+  const summary = makeElement("p", allCorrect ? "success" : "failure",
+    allCorrect ? "All answers correct!" : "Review the answers below.");
   elements.feedback.append(summary);
   const list = makeElement("ul", "result-list");
   results.forEach(result => {
@@ -223,6 +261,7 @@ async function loadVocabulary() {
     const data = await response.json();
     state.entries = data.entries || [];
     if (!state.entries.length) throw new Error("The vocabulary is empty");
+    state.progress = scheduler.load();
     renderStats();
   } catch (error) {
     elements.setupCard.hidden = true;

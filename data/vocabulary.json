@@ -10,17 +10,17 @@
       "frequency_sources": [
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
@@ -38,12 +38,12 @@
           "sources": [
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=hello&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/hello",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -58,17 +58,17 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=hello",
+              "url": "https://translate.google.com/?sl=en&tl=de&text=hello&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=hello&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/hello",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -83,17 +83,17 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=hello",
+              "url": "https://translate.google.com/?sl=en&tl=es&text=hello&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=hello&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/hello",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -117,12 +117,12 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=hello",
+              "url": "https://translate.google.com/?sl=en&tl=ja&text=hello&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=hello&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/hello",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
@@ -143,17 +143,17 @@
       "frequency_sources": [
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
@@ -171,17 +171,17 @@
           "sources": [
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=house&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/house",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=house%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/house/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -195,22 +195,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=house",
+              "url": "https://translate.google.com/?sl=en&tl=de&text=house&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=house&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/house",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=house%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/house/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -224,22 +224,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=house",
+              "url": "https://translate.google.com/?sl=en&tl=es&text=house&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=house&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/house",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=house%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/house/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -262,22 +262,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=house",
+              "url": "https://translate.google.com/?sl=en&tl=ja&text=house&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=%E5%AE%B6&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/%E5%AE%B6",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=house&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/house",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=house%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/house/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
@@ -298,17 +298,17 @@
       "frequency_sources": [
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
@@ -326,17 +326,17 @@
           "sources": [
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=water&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/water",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=water%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/water/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -350,22 +350,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=water",
+              "url": "https://translate.google.com/?sl=en&tl=de&text=water&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=water&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/water",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=water%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/water/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -379,22 +379,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=water",
+              "url": "https://translate.google.com/?sl=en&tl=es&text=water&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=water&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/water",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=water%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/water/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -417,22 +417,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=water",
+              "url": "https://translate.google.com/?sl=en&tl=ja&text=water&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=%E6%B0%B4&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/%E6%B0%B4",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=water&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/water",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=water%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/water/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
@@ -453,17 +453,17 @@
       "frequency_sources": [
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
@@ -481,17 +481,17 @@
           "sources": [
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=book&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/book",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=book%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/book/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -505,22 +505,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=book",
+              "url": "https://translate.google.com/?sl=en&tl=de&text=book&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=book&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/book",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=book%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/book/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -534,22 +534,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=book",
+              "url": "https://translate.google.com/?sl=en&tl=es&text=book&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=book&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/book",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=book%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/book/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -572,22 +572,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=book",
+              "url": "https://translate.google.com/?sl=en&tl=ja&text=book&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=%E6%9C%AC&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/%E6%9C%AC",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=book&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/book",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=book%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/book/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
@@ -608,17 +608,17 @@
       "frequency_sources": [
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
@@ -636,17 +636,17 @@
           "sources": [
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=friend&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/friend",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=friend%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/friend/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -660,22 +660,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=friend",
+              "url": "https://translate.google.com/?sl=en&tl=de&text=friend&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=friend&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/friend",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=friend%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/friend/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -689,22 +689,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=friend",
+              "url": "https://translate.google.com/?sl=en&tl=es&text=friend&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=friend&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/friend",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=friend%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/friend/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -727,22 +727,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=friend",
+              "url": "https://translate.google.com/?sl=en&tl=ja&text=friend&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=%E5%8F%8B%E4%BA%BA&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/%E5%8F%8B%E4%BA%BA",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=friend&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/friend",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=friend%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/friend/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
@@ -763,17 +763,17 @@
       "frequency_sources": [
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
@@ -791,12 +791,12 @@
           "sources": [
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=food&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/food",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -810,17 +810,17 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=food",
+              "url": "https://translate.google.com/?sl=en&tl=de&text=food&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=food&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/food",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -834,17 +834,17 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=food",
+              "url": "https://translate.google.com/?sl=en&tl=es&text=food&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=food&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/food",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -867,17 +867,17 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=food",
+              "url": "https://translate.google.com/?sl=en&tl=ja&text=food&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=%E9%A3%9F%E3%81%B9%E7%89%A9&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/%E9%A3%9F%E3%81%B9%E7%89%A9",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=food&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/food",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
@@ -898,17 +898,17 @@
       "frequency_sources": [
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
@@ -926,17 +926,17 @@
           "sources": [
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=time&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/time",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=time%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/time/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -950,22 +950,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=time",
+              "url": "https://translate.google.com/?sl=en&tl=de&text=time&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=time&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/time",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=time%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/time/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -979,22 +979,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=time",
+              "url": "https://translate.google.com/?sl=en&tl=es&text=time&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=time&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/time",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=time%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/time/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -1017,22 +1017,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=time",
+              "url": "https://translate.google.com/?sl=en&tl=ja&text=time&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=%E6%99%82%E9%96%93&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/%E6%99%82%E9%96%93",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=time&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/time",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=time%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/time/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
@@ -1053,17 +1053,17 @@
       "frequency_sources": [
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
@@ -1081,17 +1081,17 @@
           "sources": [
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=day&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/day",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=day%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/day/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -1105,22 +1105,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=day",
+              "url": "https://translate.google.com/?sl=en&tl=de&text=day&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=day&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/day",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=day%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/day/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -1134,22 +1134,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=day",
+              "url": "https://translate.google.com/?sl=en&tl=es&text=day&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=day&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/day",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=day%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/day/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -1172,22 +1172,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=day",
+              "url": "https://translate.google.com/?sl=en&tl=ja&text=day&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=%E6%97%A5&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/%E6%97%A5",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=day&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/day",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=day%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/day/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
@@ -1208,17 +1208,17 @@
       "frequency_sources": [
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
@@ -1236,12 +1236,12 @@
           "sources": [
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=name&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/name",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -1255,17 +1255,17 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=name",
+              "url": "https://translate.google.com/?sl=en&tl=de&text=name&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=name&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/name",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -1279,17 +1279,17 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=name",
+              "url": "https://translate.google.com/?sl=en&tl=es&text=name&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=name&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/name",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -1313,17 +1313,17 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=name",
+              "url": "https://translate.google.com/?sl=en&tl=ja&text=name&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=%E5%90%8D%E5%89%8D&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/%E5%90%8D%E5%89%8D",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=name&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/name",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
@@ -1344,17 +1344,17 @@
       "frequency_sources": [
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
           "name": "FrequencyWords",
-          "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+          "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
           "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
         },
         {
@@ -1372,17 +1372,17 @@
           "sources": [
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=work&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/work",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=work%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/work/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/en/en_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/en/en_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -1396,22 +1396,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=de&dt=t&dt=rm&q=work",
+              "url": "https://translate.google.com/?sl=en&tl=de&text=work&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=work&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/work",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=work%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/work/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -1425,22 +1425,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=es&dt=t&dt=rm&q=work",
+              "url": "https://translate.google.com/?sl=en&tl=es&text=work&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=work&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/work",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=work%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/work/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "FrequencyWords",
-              "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+              "url": "https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/es/es_50k.txt",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             }
           ],
@@ -1463,22 +1463,22 @@
           "sources": [
             {
               "name": "Google Translate",
-              "url": "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ja&dt=t&dt=rm&q=work",
+              "url": "https://translate.google.com/?sl=en&tl=ja&text=work&op=translate",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=%E4%BB%95%E4%BA%8B&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/%E4%BB%95%E4%BA%8B",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=work&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/work",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {
               "name": "Wiktionary",
-              "url": "https://en.wiktionary.org/w/api.php?action=parse&page=work%2Ftranslations&prop=wikitext&format=json&formatversion=2",
+              "url": "https://en.wiktionary.org/wiki/work/translations",
               "retrieved_at": "2026-12-19T08:58:58.277355+00:00"
             },
             {

@@ -1,7 +1,7 @@
 import re
 from urllib.parse import urlencode
 
-from .constants import FREQUENCY_URLS, WIKTIONARY_API_ENDPOINT
+from .constants import FREQUENCY_DOWNLOAD_URLS, FREQUENCY_URLS, WIKTIONARY_API_ENDPOINT
 from .normalization import normalize_text
 from .source_client import fetch_json, fetch_text
 
@@ -89,4 +89,4 @@ def fetch_frequency_words(language):
         payload = fetch_json(url)
         text = payload.get("parse", {}).get("wikitext", "")
         return parse_japanese_frequency_wikitext(text)
-    return parse_frequency_words(fetch_text(FREQUENCY_URLS[language]), language)
+    return parse_frequency_words(fetch_text(FREQUENCY_DOWNLOAD_URLS[language]), language)

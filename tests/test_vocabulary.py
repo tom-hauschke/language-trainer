@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from language_trainer.vocabulary import load_vocabulary, save_vocabulary, validate_vocabulary
+from language_trainer.vocabulary import load_vocabulary, migrate_source_urls, save_vocabulary, validate_vocabulary
 
 
 class VocabularyTests(unittest.TestCase):
@@ -18,6 +18,30 @@ class VocabularyTests(unittest.TestCase):
         }
         with self.assertRaises(ValueError):
             validate_vocabulary(data)
+
+    def test_source_urls_are_migrated(self):
+        data = {
+            "version": 1,
+            "entries": [
+                {
+                    "id": "en-test",
+                    "translations": {
+                        "de": {
+                            "text": "Hallo",
+                            "sources": [
+                                {
+                                    "name": "Wiktionary",
+                                    "url": "https://en.wiktionary.org/w/api.php?action=parse&page=hello&prop=wikitext&format=json",
+                                }
+                            ],
+                        }
+                    },
+                }
+            ],
+        }
+        migrate_source_urls(data)
+        source = data["entries"][0]["translations"]["de"]["sources"][0]
+        self.assertEqual(source["url"], "https://en.wiktionary.org/wiki/hello")
 
     def test_vocabulary_round_trip(self):
         data = {
