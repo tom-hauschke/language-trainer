@@ -1,6 +1,6 @@
 import unittest
 
-from language_trainer.wiktionary import parse_japanese_readings, parse_translations
+from language_trainer.wiktionary import parse_japanese_readings, parse_part_of_speech_headings, parse_translations
 
 
 class WiktionaryTests(unittest.TestCase):
@@ -18,6 +18,10 @@ class WiktionaryTests(unittest.TestCase):
     def test_link_markup_is_cleaned(self):
         wikitext = "* Spanish: {{tt|es|[[hola|¡Hola!]]}}"
         self.assertEqual(parse_translations(wikitext)["es"][0]["text"], "hola")
+
+    def test_part_of_speech_headings_are_preserved(self):
+        wikitext = "==English==\n===Noun===\n===Verb===\n===Noun===\n"
+        self.assertEqual(parse_part_of_speech_headings(wikitext), ["Noun", "Verb"])
 
     def test_translation_sense_metadata_is_preserved(self):
         wikitext = """===Noun===

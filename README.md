@@ -23,7 +23,7 @@ Progress is stored in browser local storage. Each four-language entry is one spa
 
 ## Vocabulary and sources
 
-The starter dataset contains 10 common four-language entries, or 40 words total. Each translation stores its confidence and clickable source URLs. Links open readable Wiktionary, Google Translate, or GitHub pages rather than API responses. Multiple meanings are accepted when sources provide them; each Japanese alternative includes its own Japanese text, hiragana, and romaji.
+The starter dataset contains 10 common four-language entries, or 40 words total. Each translation stores its confidence and clickable source URLs. Links open readable Wiktionary, Google Translate, or GitHub pages rather than API responses. Multiple meanings are accepted when sources provide them; each Japanese alternative includes its own Japanese text, hiragana, and romaji. Translations and alternatives also store their part of speech, and the quiz only accepts answers with the same word type as the prompt.
 
 The importer uses:
 

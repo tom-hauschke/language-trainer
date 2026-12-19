@@ -15,6 +15,8 @@ const state = {
   progress: {},
   seenEntryIds: new Set(),
   practiceAhead: false,
+  partOfSpeech: "",
+  targetTranslations: {},
 };
 
 const elements = {
@@ -61,9 +63,48 @@ function matches(answer, accepted, normalizer = normalizeAnswer) {
   return Boolean(normalized) && accepted.some(candidate => normalizer(candidate) === normalized);
 }
 
+function alternativesFor(translation) {
+  if (translation.alternatives?.length) return translation.alternatives;
+  return [
+    {
+      text: translation.text,
+      reading: translation.reading,
+      romaji: translation.romaji,
+      part_of_speech: translation.part_of_speech,
+      sources: translation.sources,
+    },
+  ];
+}
+
 function japaneseAlternatives(expected) {
-  if (expected.alternatives?.length) return expected.alternatives;
-  return [{ text: expected.text, reading: expected.reading, romaji: expected.romaji, sources: expected.sources }];
+  return alternativesFor(expected);
+}
+
+function translationForPartOfSpeech(translation, partOfSpeech) {
+  const alternatives = alternativesFor(translation).filter(
+    alternative => !partOfSpeech || alternative.part_of_speech === partOfSpeech
+  );
+  if (!alternatives.length) return null;
+  const primary = alternatives[0];
+  return {
+    ...translation,
+    text: primary.text,
+    reading: primary.reading,
+    romaji: primary.romaji,
+    accepted: alternatives.map(alternative => alternative.text),
+    accepted_readings: alternatives.map(alternative => alternative.reading).filter(Boolean),
+    accepted_romaji: alternatives.map(alternative => alternative.romaji).filter(Boolean),
+    alternatives,
+    part_of_speech: partOfSpeech || translation.part_of_speech,
+  };
+}
+
+function hasCompatibleTranslations(entry, sourceLanguage) {
+  const partOfSpeech = entry.translations[sourceLanguage].part_of_speech;
+  if (!partOfSpeech) return true;
+  return languageOrder
+    .filter(language => language !== sourceLanguage)
+    .every(language => translationForPartOfSpeech(entry.translations[language], partOfSpeech));
 }
 
 function japaneseCandidates(expected) {
@@ -177,9 +218,12 @@ function chooseEntry() {
     );
     practiceAhead = true;
   }
+  const compatibleCandidates = candidates.filter(entry => hasCompatibleTranslations(entry, sourceLanguage));
+  if (compatibleCandidates.length) candidates = compatibleCandidates;
   const entry = practiceAhead
     ? candidates[0]
     : candidates[Math.floor(Math.random() * candidates.length)];
+  state.partOfSpeech = entry.translations[sourceLanguage].part_of_speech || "";
   state.practiceAhead = practiceAhead;
   state.seenEntryIds.add(entry.id);
   state.currentEntry = entry;
@@ -195,7 +239,7 @@ function renderQuiz() {
   elements.scheduleNote.textContent = state.practiceAhead
     ? "Practice ahead — this entry is scheduled for later."
     : "Spaced repetition is shared across all four languages.";
-  elements.promptLanguage.textContent = languageNames[state.sourceLanguage];
+  elements.promptLanguage.textContent = `${languageNames[state.sourceLanguage]}${state.partOfSpeech ? ` · ${state.partOfSpeech}` : ""}`;
   elements.promptWord.textContent = source.text;
   elements.promptWord.onclick = () => openSources(state.sourceLanguage, source);
   elements.promptReading.textContent = state.sourceLanguage === "ja"
@@ -205,10 +249,27 @@ function renderQuiz() {
   elements.feedback.replaceChildren();
   elements.nextButton.hidden = true;
   elements.answerForm.querySelector("button[type=submit]").disabled = false;
-  const targetLanguages = languageOrder.filter(language => language !== state.sourceLanguage);
+  state.targetTranslations = {};
+  const requestedTargets = languageOrder.filter(language => language !== state.sourceLanguage);
+  requestedTargets.forEach(language => {
+    const expected = translationForPartOfSpeech(entry.translations[language], state.partOfSpeech);
+    if (expected) state.targetTranslations[language] = expected;
+  });
+  const targetLanguages = Object.keys(state.targetTranslations);
+  if (!targetLanguages.length) {
+    elements.feedback.textContent = "No translations with matching word types.";
+    elements.nextButton.hidden = false;
+    elements.answerForm.querySelector("button[type=submit]").disabled = true;
+    return;
+  }
   targetLanguages.forEach(language => {
+    const expected = state.targetTranslations[language];
     const field = makeElement("div", "answer-field");
-    const label = makeElement("label", "", `Answer in ${languageNames[language]}`);
+    const label = makeElement(
+      "label",
+      "",
+      `Answer in ${languageNames[language]}${expected.part_of_speech ? ` (${expected.part_of_speech})` : ""}`
+    );
     label.htmlFor = `answer-${language}`;
     const input = document.createElement("input");
     input.id = `answer-${language}`;
@@ -229,10 +290,10 @@ function renderQuiz() {
 function checkAnswers(event) {
   event.preventDefault();
   const entry = state.currentEntry;
-  const targetLanguages = languageOrder.filter(language => language !== state.sourceLanguage);
+  const targetLanguages = Object.keys(state.targetTranslations);
   const results = [];
   targetLanguages.forEach(language => {
-    const expected = entry.translations[language];
+    const expected = state.targetTranslations[language];
     const answer = document.querySelector(`#answer-${language}`).value;
     const correct = language === "ja"
       ? matchesJapanese(answer, expected)

@@ -55,6 +55,18 @@ def fetch_wiktionary(page, edition="en"):
     return payload["parse"].get("wikitext", ""), entry_url
 
 
+def parse_part_of_speech_headings(wikitext):
+    headings = []
+    for line in wikitext.splitlines():
+        match = re.match(r"^={2,}\s*([^=]+?)\s*={2,}\s*$", line)
+        if not match:
+            continue
+        heading = match.group(1).strip()
+        if heading in PART_OF_SPEECH_HEADINGS and heading not in headings:
+            headings.append(heading)
+    return headings
+
+
 def clean_wikitext(value):
     value = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]+)\]\]", r"\1", value)
     value = re.sub(r"<[^>]+>", "", value)
